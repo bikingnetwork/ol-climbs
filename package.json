@@ -1,0 +1,45 @@
+{
+  "name": "ol-climbs",
+  "version": "1.0.0",
+  "description": "Finds the climbs in a GPX track, colours them by gradient on an OpenLayers map and shows the profile of each one.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/ol-climbs.d.ts",
+      "default": "./src/ol-climbs.js"
+    },
+    "./style.css": "./src/ol-climbs.css"
+  },
+  "types": "./src/ol-climbs.d.ts",
+  "files": [
+    "src"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
+  "keywords": [
+    "openlayers",
+    "plugin",
+    "gpx",
+    "climb",
+    "elevation",
+    "gradient",
+    "cycling",
+    "hiking",
+    "openstreetmap"
+  ],
+  "author": "Biking Network (https://biking.network)",
+  "license": "MIT",
+  "homepage": "https://bikingnetwork.github.io/ol-climbs/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bikingnetwork/ol-climbs.git"
+  },
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "npm test"
+  },
+  "peerDependencies": {
+    "ol": "^10.0.0"
+  }
+}
